@@ -35,4 +35,5 @@ android {
 
 dependencies {
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.aar"))))
+    implementation("androidx.fragment:fragment:1.8.5")
 }
