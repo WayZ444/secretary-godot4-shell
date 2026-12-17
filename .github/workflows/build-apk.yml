@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       godot_aar_url:
-        description: "Opsional: URL langsung ke godot-lib.4.7.x.template_release.aar"
+        description: Opsional URL langsung ke godot-lib.4.7.x.template_release.aar
         required: false
-        default: "https://sourceforge.net/projects/godot-engine.mirror/files/4.7-stable/godot-lib.4.7.stable.template_release.aar/download"
+        default: https://sourceforge.net/projects/godot-engine.mirror/files/4.7-stable/godot-lib.4.7.stable.template_release.aar/download
 jobs:
   build:
     runs-on: ubuntu-latest
